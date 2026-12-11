@@ -1,4 +1,4 @@
-# Hi, I'm Mohd Fahmi Hakim 👋
+# Hi, I'm Mohd Fahmi Hakim 
 
 **Cyber Security Graduate (UNITEN, CGPA 3.60) | SOC Operations | Malware Analysis & DFIR**
 
